@@ -1,6 +1,6 @@
-# MinorGlitch Homebrew tap
+# Homebrew tap
 
-[Homebrew](https://brew.sh) formulae for MinorGlitch projects.
+[Homebrew](https://brew.sh) formulae for my projects.
 
 | Formula | Description |
 | --- | --- |
